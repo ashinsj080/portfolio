@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashin Shaji | Portfolio</title>
+    <style>
+        :root {
+            --forest-deep: #064e3b;
+            --forest-mid: #059669;
+            --forest-light: #ecfdf5;
+            --white: #ffffff;
+            --text-dark: #111827;
+            --text-muted: #4b5563;
+            --border: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 10%;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--forest-deep);
+            letter-spacing: -0.5px;
+        }
+
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        nav ul li a:hover { color: var(--forest-deep); }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            padding: 100px 10%;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: radial-gradient(circle at top right, var(--forest-light), transparent);
+        }
+
+        .hero .badge {
+            background: var(--forest-light);
+            color: var(--forest-deep);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            width: fit-content;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--forest-deep);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 650px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* --- BUTTONS --- */
+        .cta-group { display: flex; gap: 1rem; }
+
+        .btn {
+            padding: 0.8rem 1.8rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--forest-deep);
+            color: var(--white);
+            border: 1px solid var(--forest-deep);
+        }
+
+        .btn-primary:hover {
+            background: var(--forest-mid);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--text-dark);
+            border: 1px solid var(--border);
+        }
+
+        /* --- SKILLS SECTION --- */
+        section { padding: 80px 10%; }
+        h2 { font-size: 2rem; color: var(--forest-deep); margin-bottom: 2rem; }
+
+        .skills-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .skill-tag {
+            background: var(--forest-light);
+            color: var(--forest-deep);
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid rgba(6, 78, 59, 0.1);
+        }
+
+        /* --- PROJECTS --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            padding: 2.5rem;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: 0.3s;
+            background: var(--white);
+        }
+
+        .project-card:hover {
+            border-color: var(--forest-mid);
+            box-shadow: 0 12px 24px rgba(6, 78, 59, 0.08);
+        }
+
+        .project-link {
+            color: var(--forest-mid);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 80px 10% 40px;
+            background: var(--forest-deep);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .footer-links { margin: 2rem 0; display: flex; justify-content: center; gap: 2.5rem; }
+        .footer-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-weight: 500; }
+        .footer-links a:hover { color: var(--white); }
+
+        @media (max-width: 768px) {
+            nav ul { display: none; }
+            .hero, section { padding: 60px 5%; }
+            .footer-links { gap: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ASHIN SHAJI</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="about" class="hero">
+        <div class="badge">VIMAL JYOTHI ENGINEERING COLLEGE</div>
+        <h1>Ashin Shaji</h1>
+        <p>1st Year Computer Science & Engineering student. Building sustainable digital solutions and exploring the future of web architecture.</p>
+        <div class="cta-group">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="mailto:ashinsj080@gmail.com" class="btn btn-secondary">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="skills">
+        <h2>Technical Stack</h2>
+        <div class="skills-wrapper">
+            <div class="skill-tag">C</div>
+            <div class="skill-tag">C++</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">HTML5</div>
+            <div class="skill-tag">CSS3</div>
+            <div class="skill-tag">JavaScript</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="grid">
+            <article class="project-card">
+                <h3>NomadNode</h3>
+                <p>A travel planning platform centered on community-vetted itineraries and transportation data logic.</p>
+                <a href="https://nomadnode-debbe.web.app/" target="_blank" class="project-link">EXPLORE PROJECT &rarr;</a>
+            </article>
+
+            <article class="project-card">
+                <h3>Grab&Go</h3>
+                <p>An initiative to implement streamlined vending machine services within the college campus environment.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2 style="color: white; margin-bottom: 1rem;">Let's Connect</h2>
+        <div class="footer-links">
+            <a href="mailto:ashinsj080@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/ashinsj080" target="_blank">GitHub</a>
+        </div>
+        <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 3rem;">
+            &copy; 2026 Ashin Shaji. Developed with HTML & CSS.
+        </p>
+    </footer>
+
+</body>
+</html>
